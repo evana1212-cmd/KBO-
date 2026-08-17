@@ -1,0 +1,452 @@
+[
+  {
+    "id": "LG-01",
+    "category": "LG",
+    "question": "LG 트윈스가 정식으로 창단된 연도는?",
+    "choices": [
+      "1982년",
+      "1986년",
+      "1990년",
+      "1994년"
+    ],
+    "answerIndex": 2,
+    "explanation": "LG 트윈스는 1990년 MBC 청룡을 인수하며 정식으로 창단되었습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LG-02",
+    "category": "LG",
+    "question": "LG 트윈스의 전신 구단 이름은?",
+    "choices": [
+      "OB 베어스",
+      "MBC 청룡",
+      "삼미 슈퍼스타즈",
+      "해태 타이거즈"
+    ],
+    "answerIndex": 1,
+    "explanation": "LG 트윈스의 전신은 MBC 청룡으로, 1990년 LG그룹이 인수하며 이름이 바뀌었습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LG-03",
+    "category": "LG",
+    "question": "LG 트윈스가 두산 베어스와 함께 홈구장으로 사용하는 구장은?",
+    "choices": [
+      "고척스카이돔",
+      "잠실야구장",
+      "사직야구장",
+      "대구삼성라이온즈파크"
+    ],
+    "answerIndex": 1,
+    "explanation": "LG 트윈스는 두산 베어스와 함께 서울 잠실야구장을 홈구장으로 공동 사용합니다.",
+    "difficulty": "EASY",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LG-04",
+    "category": "LG",
+    "question": "2025시즌까지 LG 트윈스의 한국시리즈 통산 우승 횟수는?",
+    "choices": [
+      "2회",
+      "3회",
+      "4회",
+      "5회"
+    ],
+    "answerIndex": 2,
+    "explanation": "LG 트윈스는 1990년, 1994년, 2023년, 2025년 한국시리즈에서 우승해 2025시즌까지 통산 4회 우승했습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LG-05",
+    "category": "LG",
+    "question": "2025년 한국시리즈에서 LG 트윈스가 우승할 때 상대한 팀은?",
+    "choices": [
+      "삼성 라이온즈",
+      "한화 이글스",
+      "KIA 타이거즈",
+      "SSG 랜더스"
+    ],
+    "answerIndex": 1,
+    "explanation": "LG 트윈스는 2025년 한국시리즈에서 한화 이글스를 상대로 우승했습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LG-06",
+    "category": "LG",
+    "question": "LG 트윈스에서 등번호 41번을 영구결번으로 지정한 투수는?",
+    "choices": [
+      "이상훈",
+      "김용수",
+      "정삼흠",
+      "이동현"
+    ],
+    "answerIndex": 1,
+    "explanation": "김용수는 LG 트윈스의 마무리 투수로 활약했으며 등번호 41번이 영구결번으로 지정되었습니다.",
+    "difficulty": "HARD",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LG-07",
+    "category": "LG",
+    "question": "LG 트윈스에서 등번호 9번을 영구결번으로 지정한 외야수는?",
+    "choices": [
+      "박용택",
+      "이병규",
+      "이진영",
+      "김재현"
+    ],
+    "answerIndex": 1,
+    "explanation": "이병규(9번)는 LG 트윈스의 대표 타자로, 등번호 9번이 영구결번으로 지정되었습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LG-08",
+    "category": "LG",
+    "question": "LG 트윈스에서 등번호 33번을 영구결번으로 지정한 선수는?",
+    "choices": [
+      "이병규",
+      "김재현",
+      "박용택",
+      "유지현"
+    ],
+    "answerIndex": 2,
+    "explanation": "박용택은 LG 트윈스 프랜차이즈 스타로, 등번호 33번이 영구결번으로 지정되었습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LG-09",
+    "category": "LG",
+    "question": "LG 트윈스가 한국시리즈에서 처음 우승한 연도는?",
+    "choices": [
+      "1989년",
+      "1990년",
+      "1994년",
+      "1997년"
+    ],
+    "answerIndex": 1,
+    "explanation": "LG 트윈스는 창단 첫 해인 1990년 한국시리즈에서 우승했습니다.",
+    "difficulty": "EASY",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LG-10",
+    "category": "LG",
+    "question": "LG 트윈스의 모기업은?",
+    "choices": [
+      "삼성그룹",
+      "LG그룹",
+      "롯데그룹",
+      "SK그룹"
+    ],
+    "answerIndex": 1,
+    "explanation": "LG 트윈스의 모기업은 LG그룹입니다.",
+    "difficulty": "EASY",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-01",
+    "category": "LOTTE",
+    "question": "롯데 자이언츠의 홈구장은?",
+    "choices": [
+      "목동야구장",
+      "사직야구장",
+      "마산야구장",
+      "한화생명볼파크"
+    ],
+    "answerIndex": 1,
+    "explanation": "롯데 자이언츠는 부산 사직야구장을 홈구장으로 사용합니다.",
+    "difficulty": "EASY",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-02",
+    "category": "LOTTE",
+    "question": "롯데 자이언츠가 프로야구단으로 전환한 연도는?",
+    "choices": [
+      "1975년",
+      "1980년",
+      "1982년",
+      "1985년"
+    ],
+    "answerIndex": 2,
+    "explanation": "롯데 자이언츠는 1982년 KBO 리그 출범과 함께 프로야구단으로 전환했습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-03",
+    "category": "LOTTE",
+    "question": "롯데 자이언츠가 실업(아마추어) 야구단으로 처음 창단된 연도는?",
+    "choices": [
+      "1970년",
+      "1975년",
+      "1978년",
+      "1982년"
+    ],
+    "answerIndex": 1,
+    "explanation": "롯데 자이언츠는 1975년 실업(아마추어) 야구단으로 처음 창단되었습니다.",
+    "difficulty": "HARD",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-04",
+    "category": "LOTTE",
+    "question": "롯데 자이언츠의 한국시리즈 통산 우승 횟수는?",
+    "choices": [
+      "1회",
+      "2회",
+      "3회",
+      "4회"
+    ],
+    "answerIndex": 1,
+    "explanation": "롯데 자이언츠는 1984년과 1992년 한국시리즈에서 우승해 통산 2회 우승했습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-05",
+    "category": "LOTTE",
+    "question": "다음 중 롯데 자이언츠가 한국시리즈에서 우승한 연도는?",
+    "choices": [
+      "1990년",
+      "1992년",
+      "1994년",
+      "1997년"
+    ],
+    "answerIndex": 1,
+    "explanation": "롯데 자이언츠는 1992년 한국시리즈에서 우승했습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-06",
+    "category": "LOTTE",
+    "question": "등번호 11번을 영구결번한, '무쇠팔'로 불린 롯데의 전설적 투수는?",
+    "choices": [
+      "최동원",
+      "윤학길",
+      "염종석",
+      "강영식"
+    ],
+    "answerIndex": 0,
+    "explanation": "'무쇠팔' 최동원은 롯데 자이언츠의 전설적 투수로, 등번호 11번이 영구결번으로 지정되었습니다.",
+    "difficulty": "EASY",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-07",
+    "category": "LOTTE",
+    "question": "등번호 10번을 영구결번한 롯데의 '국민타자'는?",
+    "choices": [
+      "정수근",
+      "조성환",
+      "손아섭",
+      "이대호"
+    ],
+    "answerIndex": 3,
+    "explanation": "'국민타자' 이대호는 롯데 자이언츠의 등번호 10번을 영구결번으로 지정받았습니다.",
+    "difficulty": "EASY",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-08",
+    "category": "LOTTE",
+    "question": "롯데 자이언츠의 연고지는?",
+    "choices": [
+      "대구광역시",
+      "부산광역시",
+      "인천광역시",
+      "광주광역시"
+    ],
+    "answerIndex": 1,
+    "explanation": "롯데 자이언츠의 연고지는 부산광역시입니다.",
+    "difficulty": "EASY",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-09",
+    "category": "LOTTE",
+    "question": "최동원의 영구결번이 지정된 연도는?",
+    "choices": [
+      "2005년",
+      "2008년",
+      "2011년",
+      "2015년"
+    ],
+    "answerIndex": 2,
+    "explanation": "최동원의 영구결번은 2011년에 지정되었습니다.",
+    "difficulty": "HARD",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "LOT-10",
+    "category": "LOTTE",
+    "question": "이대호의 영구결번이 지정된 연도는?",
+    "choices": [
+      "2019년",
+      "2020년",
+      "2022년",
+      "2023년"
+    ],
+    "answerIndex": 2,
+    "explanation": "이대호의 영구결번은 2022년에 지정되었습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-01",
+    "category": "KBO_GENERAL",
+    "question": "1982년 한국프로야구 원년에 참가한 6개 구단이 아닌 팀은?",
+    "choices": [
+      "MBC 청룡",
+      "삼성 라이온즈",
+      "해태 타이거즈",
+      "키움 히어로즈"
+    ],
+    "answerIndex": 3,
+    "explanation": "1982년 원년 6개 구단은 MBC 청룡, 삼성 라이온즈, 해태 타이거즈, OB 베어스, 롯데 자이언츠, 삼미 슈퍼스타즈였으며, 키움 히어로즈는 이후 창단된 구단입니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-02",
+    "category": "KBO_GENERAL",
+    "question": "현재(2026년 기준) KBO 리그에 소속된 프로야구 구단은 총 몇 개인가?",
+    "choices": [
+      "8개",
+      "9개",
+      "10개",
+      "11개"
+    ],
+    "answerIndex": 2,
+    "explanation": "2026년 기준 KBO 리그는 10개 구단 체제로 운영되고 있습니다.",
+    "difficulty": "EASY",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-03",
+    "category": "KBO_GENERAL",
+    "question": "KBO 리그 정규시즌에서 한 팀이 치르는 경기 수는?",
+    "choices": [
+      "126경기",
+      "133경기",
+      "144경기",
+      "162경기"
+    ],
+    "answerIndex": 2,
+    "explanation": "KBO 리그 정규시즌은 한 팀당 144경기를 치릅니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-04",
+    "category": "KBO_GENERAL",
+    "question": "KBO 한국시리즈는 몇 선승제로 진행되는가?",
+    "choices": [
+      "3선승제",
+      "4선승제",
+      "5선승제",
+      "7선승제"
+    ],
+    "answerIndex": 1,
+    "explanation": "KBO 한국시리즈는 4선승제로 진행됩니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-05",
+    "category": "KBO_GENERAL",
+    "question": "KBO 포스트시즌에서 준플레이오프는 정규시즌 몇 위 팀부터 참가하는가?",
+    "choices": [
+      "2위",
+      "3위",
+      "4위",
+      "5위"
+    ],
+    "answerIndex": 1,
+    "explanation": "준플레이오프는 정규시즌 3위 팀부터 참가합니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-06",
+    "category": "KBO_GENERAL",
+    "question": "2025년 KBO 한국시리즈에서 우승한 팀은?",
+    "choices": [
+      "한화 이글스",
+      "LG 트윈스",
+      "KIA 타이거즈",
+      "삼성 라이온즈"
+    ],
+    "answerIndex": 1,
+    "explanation": "2025년 KBO 한국시리즈에서는 LG 트윈스가 우승했습니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-07",
+    "category": "KBO_GENERAL",
+    "question": "한국프로야구가 정식 출범해 원년 시즌을 치른 연도는?",
+    "choices": [
+      "1980년",
+      "1981년",
+      "1982년",
+      "1983년"
+    ],
+    "answerIndex": 2,
+    "explanation": "한국프로야구는 1982년 정식 출범해 원년 시즌을 치렀습니다.",
+    "difficulty": "EASY",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-08",
+    "category": "KBO_GENERAL",
+    "question": "KBO 올스타전은 일반적으로 어느 계절/월에 열리는가?",
+    "choices": [
+      "4월",
+      "5월",
+      "7월",
+      "9월"
+    ],
+    "answerIndex": 2,
+    "explanation": "KBO 올스타전은 일반적으로 7월에 열립니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-09",
+    "category": "KBO_GENERAL",
+    "question": "2025시즌부터 KBO 정규시즌 연장전은 몇 회까지 진행 후 무승부 처리되는가?",
+    "choices": [
+      "9회",
+      "11회",
+      "12회",
+      "15회"
+    ],
+    "answerIndex": 1,
+    "explanation": "2025년 2월 KBO 이사회 결정에 따라 정규시즌 연장전은 기존 12회에서 11회로 단축되었습니다.",
+    "difficulty": "HARD",
+    "lastVerifiedAt": "2026-08-17"
+  },
+  {
+    "id": "KBO-10",
+    "category": "KBO_GENERAL",
+    "question": "정규시즌 1위와 한국시리즈 우승을 모두 차지했을 때를 가리키는 용어는?",
+    "choices": [
+      "그랜드슬램",
+      "통합우승",
+      "더블우승",
+      "페넌트우승"
+    ],
+    "answerIndex": 1,
+    "explanation": "정규시즌 1위와 한국시리즈 우승을 모두 차지하는 것을 '통합우승'이라고 부릅니다.",
+    "difficulty": "NORMAL",
+    "lastVerifiedAt": "2026-08-17"
+  }
+]
