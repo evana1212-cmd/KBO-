@@ -2,7 +2,6 @@
 
 import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import Link from "next/link";
 import { FAVORITE_TEAMS, TEAM_LABEL, type FavoriteTeam } from "@/lib/types";
 
 const TEAM_BUTTON_STYLE: Record<FavoriteTeam, string> = {
@@ -77,7 +76,7 @@ export default function HomePage() {
           />
 
           <div className="space-y-2 text-left">
-            <p className="text-center text-xs text-neutral-500">응원하는 팀을 선택하세요 (팀별 랭킹에 반영돼요)</p>
+            <p className="text-center text-xs text-neutral-500">응원하는 팀을 선택하세요</p>
             <div className="grid grid-cols-2 gap-2">
               {FAVORITE_TEAMS.map((t) => (
                 <button
@@ -103,10 +102,6 @@ export default function HomePage() {
             {loading ? "준비 중..." : "시작하기"}
           </button>
         </form>
-
-        <Link href="/leaderboard" className="inline-block text-sm text-neutral-500 underline">
-          전체 랭킹 보기
-        </Link>
       </div>
     </main>
   );

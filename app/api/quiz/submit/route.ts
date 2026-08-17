@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
 import { submitQuizSession } from "@/lib/quizSession";
-import { addLeaderboardEntry } from "@/lib/leaderboardStore";
 
 export async function POST(request: Request) {
   let body: unknown;
@@ -32,17 +31,9 @@ export async function POST(request: Request) {
     );
   }
 
-  const entry = await addLeaderboardEntry(
-    result.result.nickname,
-    result.result.team,
-    result.result.totalScore,
-    result.result.categoryScores
-  );
-
   return NextResponse.json({
-    entryId: entry.id,
-    nickname: entry.nickname,
-    team: entry.team,
+    nickname: result.result.nickname,
+    team: result.result.team,
     totalScore: result.result.totalScore,
     categoryScores: result.result.categoryScores,
     details: result.result.details,

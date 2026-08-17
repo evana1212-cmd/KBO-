@@ -19,7 +19,6 @@ interface QuestionDetail {
 }
 
 interface SubmitResult {
-  entryId: string;
   nickname: string;
   team: FavoriteTeam;
   totalScore: number;
@@ -107,21 +106,13 @@ export default function ResultPage() {
           ))}
         </div>
 
-        <div className="flex gap-2">
-          <Link
-            href={`/leaderboard?team=${result.team}`}
-            className="flex-1 rounded-xl bg-blue-700 px-4 py-3 text-center text-sm font-semibold text-white"
-          >
-            {TEAM_LABEL[result.team]} 랭킹 보기
-          </Link>
-          <button
-            type="button"
-            onClick={handleShare}
-            className="flex-1 rounded-xl border border-neutral-300 px-4 py-3 text-sm font-semibold"
-          >
-            공유하기
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={handleShare}
+          className="w-full rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white"
+        >
+          공유하기
+        </button>
         {shareMessage && <p className="text-center text-xs text-neutral-500">{shareMessage}</p>}
 
         <Link href="/" className="block text-center text-sm text-neutral-500 underline">

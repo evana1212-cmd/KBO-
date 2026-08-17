@@ -53,17 +53,7 @@ export interface CategoryScores {
   KBO_GENERAL: number;
 }
 
-export interface LeaderboardEntry {
-  id: string;
-  nickname: string;
-  team: FavoriteTeam;
-  totalScore: number;
-  categoryScores: CategoryScores;
-  createdAt: string;
-}
-
 export interface SubmitResult {
-  entryId: string;
   nickname: string;
   team: FavoriteTeam;
   totalScore: number;
